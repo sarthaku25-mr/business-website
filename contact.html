@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Acme Fitness — Contact</title>
+  <meta name="description" content="Contact Acme Fitness for memberships, coaching, and support." />
+
+  <!-- Fonts -->
+  <link rel="preload" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" as="style" onload="this.onload=null;this.rel='stylesheet'">
+  <noscript><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet"></noscript>
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="css/main.css" />
+  <link rel="stylesheet" href="css/layout.css" />
+  <link rel="stylesheet" href="css/responsive.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- Header -->
+  <header class="site-header">
+    <div class="container header-grid">
+      <a class="brand" href="index.html">
+        <img src="images/optimized/logo.png" alt="Acme Fitness logo" width="120" height="36" />
+      </a>
+      <button class="menu-toggle" aria-label="Open main menu" aria-expanded="false" aria-controls="primary-nav">
+        <span class="menu-toggle__bar"></span>
+        <span class="menu-toggle__bar"></span>
+        <span class="menu-toggle__bar"></span>
+      </button>
+      <nav id="primary-nav" class="primary-nav" aria-label="Primary">
+        <ul class="nav-list">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="contact.html" aria-current="page">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Main Content -->
+  <main id="main" class="site-main">
+    <!-- Page Hero -->
+    <section class="page-hero section">
+      <div class="container">
+        <h1>Contact Us</h1>
+        <p>Questions? Bookings? We’re here to help you on your fitness journey.</p>
+      </div>
+    </section>
+
+    <!-- Contact Form -->
+    <section class="section" aria-labelledby="contact-form-heading">
+      <div class="container">
+        <h2 id="contact-form-heading">Send us a message</h2>
+        <form id="contact-form" novalidate aria-describedby="contact-help">
+          <p id="contact-help" class="form-help">All fields are required.</p>
+
+          <div class="form-field">
+            <label for="name">Name</label>
+            <input id="name" name="name" type="text" autocomplete="name" required />
+            <span class="error" id="error-name" role="alert" aria-live="polite"></span>
+          </div>
+
+          <div class="form-field">
+            <label for="email">Email</label>
+            <input id="email" name="email" type="email" autocomplete="email" required />
+            <span class="error" id="error-email" role="alert" aria-live="polite"></span>
+          </div>
+
+          <div class="form-field">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="5" required></textarea>
+            <span class="error" id="error-message" role="alert" aria-live="polite"></span>
+          </div>
+
+          <button class="btn btn--primary" type="submit">Send</button>
+          <p class="success" id="success-msg" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+
+    <!-- Optional Support Illustration -->
+    <section class="section">
+      <div class="container">
+        <figure>
+          <img src="images/optimized/support-icon.png" alt="Customer support illustration" width="300" height="200" />
+          <figcaption class="visually-hidden">Customer support team illustration</figcaption>
+        </figure>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <p>© Acme Fitness. All rights reserved.</p>
+      <nav aria-label="Footer">
+        <ul class="footer-nav">
+          <li><a href="about.html">About</a></li>
+          <li><a href="services.html">Services</a></li>
+        </ul>
+      </nav>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="js/main.js" defer></script>
+  <script src="js/form-validation.js" defer></script>
+</body>
+</html>

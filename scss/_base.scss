@@ -1,0 +1,36 @@
+@use 'variables' as *;
+@use 'mixins' as *;
+
+*,
+*::before,
+*::after { box-sizing: border-box; }
+
+html { scroll-behavior: smooth; }
+
+body {
+  margin: 0;
+  font-family: $font-sans;
+  color: $color-text;
+  background: $color-bg;
+  line-height: 1.6;
+}
+
+img { max-width: 100%; height: auto; }
+
+a { color: $color-primary; text-decoration-thickness: 0.08em; }
+
+.visually-hidden { @include sr-only; }
+.skip-link {
+  position: absolute; inset-inline-start: $space-4; inset-block-start: $space-4;
+  background: $color-surface; color: $color-text; padding: $space-3 $space-4;
+  border-radius: 0.4rem; transform: translateY(-150%); transition: transform 150ms ease;
+}
+.skip-link:focus { transform: translateY(0); @include focus-ring; }
+
+.container { @include container; }
+
+.section { padding-block: $space-8; }
+h1 { font-size: $fs-1; margin: 0 0 $space-4; }
+h2 { font-size: $fs-2; margin: 0 0 $space-4; }
+h3 { font-size: $fs-3; margin: 0 0 $space-3; }
+p { margin: 0 0 $space-4; color: $color-muted; }

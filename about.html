@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Acme Fitness — About</title>
+  <meta name="description" content="Learn about Acme Fitness coaches, mission, and facility." />
+
+  <!-- Fonts -->
+  <link rel="preload" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" as="style" onload="this.onload=null;this.rel='stylesheet'">
+  <noscript><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet"></noscript>
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="css/main.css" />
+  <link rel="stylesheet" href="css/layout.css" />
+  <link rel="stylesheet" href="css/responsive.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- Header -->
+  <header class="site-header">
+    <div class="container header-grid">
+      <a class="brand" href="index.html">
+        <img src="images/optimized/logo.png" alt="Acme Fitness logo" width="120" height="36" />
+      </a>
+      <button class="menu-toggle" aria-label="Open main menu" aria-expanded="false" aria-controls="primary-nav">
+        <span class="menu-toggle__bar"></span>
+        <span class="menu-toggle__bar"></span>
+        <span class="menu-toggle__bar"></span>
+      </button>
+      <nav id="primary-nav" class="primary-nav" aria-label="Primary">
+        <ul class="nav-list">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html" aria-current="page">About</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Main Content -->
+  <main id="main" class="site-main">
+    <!-- Page Hero -->
+    <section class="page-hero section">
+      <div class="container">
+        <h1>About Acme Fitness</h1>
+        <p>We help people build healthy, sustainable habits through expert coaching.</p>
+      </div>
+    </section>
+
+    <!-- Mission Section -->
+    <section class="section">
+      <div class="container grid two-col">
+        <div>
+          <h2>Our mission</h2>
+          <p>Empower our community with personalized training that fits real life.</p>
+        </div>
+        <figure>
+          <img src="images/optimized/gym-interior.png" alt="Modern gym facility" width="600" height="400" />
+          <figcaption class="visually-hidden">Acme Fitness gym interior</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- Team Section -->
+    <section class="section">
+      <div class="container card-grid">
+        <article class="card">
+          <img src="images/optimized/team-coach.png" alt="Head coach portrait" width="300" height="200" />
+          <h3 class="card__title">Head Coach</h3>
+          <p class="card__body">Certified trainer with 10+ years of experience in personalized fitness programs.</p>
+        </article>
+        <article class="card">
+          <img src="images/optimized/team-nutrition.png" alt="Nutrition specialist portrait" width="300" height="200" />
+          <h3 class="card__title">Nutrition Specialist</h3>
+          <p class="card__body">Expert in diet planning and sustainable nutrition for all lifestyles.</p>
+        </article>
+        <article class="card">
+          <img src="images/optimized/team-support.png" alt="Customer support staff portrait" width="300" height="200" />
+          <h3 class="card__title">Support Staff</h3>
+          <p class="card__body">Friendly team ensuring your fitness journey is smooth and enjoyable.</p>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <p>© Acme Fitness. All rights reserved.</p>
+      <nav aria-label="Footer">
+        <ul class="footer-nav">
+          <li><a href="services.html">Services</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="js/main.js" defer></script>
+</body>
+</html>

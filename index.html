@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Acme Fitness — Home</title>
+  <meta name="description" content="Acme Fitness: Personalized training, classes, and membership plans." />
+
+  <!-- Fonts -->
+  <link rel="preload" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" as="style" onload="this.onload=null;this.rel='stylesheet'">
+  <noscript><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet"></noscript>
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="css/main.css" />
+  <link rel="stylesheet" href="css/layout.css" />
+  <link rel="stylesheet" href="css/responsive.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- Header -->
+  <header class="site-header" role="banner">
+    <div class="container header-grid">
+      <a class="brand" href="index.html">
+        <img src="images/optimized/logo.png" alt="Acme Fitness logo" width="120" height="36" />
+      </a>
+      <button class="menu-toggle" aria-label="Open main menu" aria-expanded="false" aria-controls="primary-nav">
+        <span class="menu-toggle__bar"></span>
+        <span class="menu-toggle__bar"></span>
+        <span class="menu-toggle__bar"></span>
+      </button>
+      <nav id="primary-nav" class="primary-nav" aria-label="Primary">
+        <ul class="nav-list">
+          <li><a href="index.html" aria-current="page">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Main Content -->
+  <main id="main" class="site-main">
+    <!-- Hero Section -->
+    <section class="hero section">
+      <div class="container hero-grid">
+        <div class="hero__content">
+          <h1>Train smarter. Feel stronger.</h1>
+          <p>Personal coaching, group classes, and plans tailored to you.</p>
+          <div class="actions">
+            <a class="btn btn--primary" href="#plans">View plans</a>
+            <a class="btn btn--outline" href="services.html">Explore services</a>
+          </div>
+        </div>
+        <figure class="hero__image">
+          <img src="images/optimized/hero-banner.png" alt="Trainer guiding client with weights" width="640" height="420" />
+          <figcaption class="visually-hidden">Hero banner showing training session</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="features section" aria-labelledby="features-heading">
+      <div class="container">
+        <h2 id="features-heading">Why choose Acme</h2>
+        <div class="card-grid">
+          <article class="card">
+            <img src="images/optimized/coach.png" alt="Certified fitness coach" width="300" height="200" />
+            <h3 class="card__title">Certified Coaches</h3>
+            <p class="card__body">Work with pros who tailor programs to your goals.</p>
+          </article>
+          <article class="card">
+            <img src="images/optimized/flexible-plans-card.png" alt="Flexible membership plans illustration" width="300" height="200" />
+            <h3 class="card__title">Flexible Plans</h3>
+            <p class="card__body">Memberships and sessions that fit your schedule.</p>
+          </article>
+          <article class="card">
+            <img src="images/optimized/modern-gym-facility-card.png" alt="Modern gym facility" width="300" height="200" />
+            <h3 class="card__title">Modern Facility</h3>
+            <p class="card__body">Top equipment, clean space, and recovery tools.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Membership Plans -->
+    <section id="plans" class="plans section" aria-labelledby="plans-heading">
+      <div class="container">
+        <h2 id="plans-heading">Membership Plans</h2>
+        <div class="plans-grid">
+          <article class="plan-card">
+            <h3 class="plan-card__title">Starter</h3>
+            <p class="plan-card__price">₹999/mo</p>
+            <ul class="plan-card__list">
+              <li>Gym access</li>
+              <li>1 class/week</li>
+            </ul>
+            <button class="btn btn--primary">Choose plan</button>
+          </article>
+          <article class="plan-card">
+            <h3 class="plan-card__title">Pro</h3>
+            <p class="plan-card__price">₹1,999/mo</p>
+            <ul class="plan-card__list">
+              <li>Gym + classes</li>
+              <li>1 coaching session</li>
+            </ul>
+            <button class="btn btn--primary">Choose plan</button>
+          </article>
+          <article class="plan-card">
+            <h3 class="plan-card__title">Elite</h3>
+            <p class="plan-card__price">₹2,999/mo</p>
+            <ul class="plan-card__list">
+              <li>Unlimited classes</li>
+              <li>Weekly coaching</li>
+            </ul>
+            <button class="btn btn--primary">Choose plan</button>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer" role="contentinfo">
+    <div class="container footer-grid">
+      <p>© Acme Fitness. All rights reserved.</p>
+      <nav aria-label="Footer">
+        <ul class="footer-nav">
+          <li><a href="about.html">About</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          <li><a href="#top" class="scroll">Back to top</a></li>
+        </ul>
+      </nav>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="js/main.js" defer></script>
+</body>
+</html>

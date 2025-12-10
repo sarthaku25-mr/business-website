@@ -1,0 +1,96 @@
+/* Minimal baseline if not compiling SCSS */
+:root {
+  --bg: #0f1115;
+  --surface: #161a22;
+  --primary: #4f9cf9;
+  --text: #eef1f5;
+  --muted: #9aa5b1;
+}
+*,
+*::before,
+*::after { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  margin: 0; font-family: Inter, system-ui, -apple-system, Segoe UI, Roboto, Helvetica Neue, Arial, Noto Sans, sans-serif;
+  color: var(--text); background: var(--bg); line-height: 1.6;
+}
+img { max-width: 100%; height: auto; }
+a { color: var(--primary); text-decoration-thickness: 0.08em; }
+.visually-hidden { position: absolute !important; width: 1px !important; height: 1px !important; padding: 0 !important; margin: -1px !important; overflow: hidden !important; clip: rect(0,0,0,0) !important; white-space: nowrap !important; border: 0 !important; }
+.skip-link { position: absolute; left: 1rem; top: 1rem; background: var(--surface); color: var(--text); padding: 0.5rem 0.75rem; border-radius: 0.4rem; transform: translateY(-150%); transition: transform 150ms ease; }
+.skip-link:focus { transform: translateY(0); outline: 2px solid var(--primary); outline-offset: 2px; }
+.container { width: min(100% - 2rem, 1100px); margin-inline: auto; }
+.section { padding-block: 3rem; }
+h1 { font-size: clamp(1.75rem, 1.4rem + 1.5vw, 2.5rem); margin: 0 0 1rem; }
+h2 { font-size: clamp(1.25rem, 1rem + 0.5vw, 1.5rem); margin: 0 0 1rem; }
+h3 { font-size: 1rem; margin: 0 0 0.75rem; }
+p { margin: 0 0 1rem; color: var(--muted); }
+
+.site-header { background: var(--surface); padding-block: 0.75rem; }
+.brand img { display: block; }
+.btn { display: inline-block; padding: 1rem 1.5rem; border-radius: 0.6rem; font-weight: 600; text-decoration: none; background: var(--surface); color: var(--text); border: 1px solid transparent; transition: transform 150ms ease, box-shadow 150ms ease, background 200ms ease; }
+.btn:hover { transform: translateY(-1px); }
+.btn--primary { background: var(--primary); color: #0b1220; }
+.btn--outline { background: transparent; border-color: var(--muted); }
+.actions { display: flex; gap: 1rem; }
+
+.card { background: var(--surface); border: 1px solid rgba(255,255,255,0.08); border-radius: 0.8rem; padding: 2rem; }
+.card__title { color: var(--text); }
+.card__body { color: var(--muted); }
+
+.plan-card__price { font-weight: 700; color: var(--primary); margin-bottom: 0.75rem; }
+.plan-card__list { padding-left: 1.25rem; margin: 0 0 1rem; }
+
+.site-footer { padding-block: 2rem; border-top: 1px solid rgba(255,255,255,0.08); background: var(--surface); }
+
+.form-field { margin-bottom: 1.5rem; display: grid; gap: 0.5rem; }
+input, textarea { background: #0c0f14; color: var(--text); border: 1px solid rgba(255,255,255,0.12); border-radius: 0.5rem; padding: 1rem; }
+input:focus-visible, textarea:focus-visible { outline: none; box-shadow: 0 0 0 2px var(--primary); }
+.error { color: #ff5252; min-height: 1.25rem; }
+.success { color: #2ecc71; min-height: 1.25rem; }
+
+
+/* Global image styling */
+img {
+  max-width: 100%;   /* Prevents overflow */
+  height: auto;      /* Keeps aspect ratio */
+  display: block;    /* Removes inline gaps */
+  border-radius: 0.5rem; /* Rounded corners for a modern look */
+}
+
+/* Logo */
+header .brand img {
+  max-width: 120px;
+  height: auto;
+}
+
+/* Hero banner */
+.hero__image img {
+  width: 100%;
+  height: auto;
+  border-radius: 0.75rem;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.25);
+}
+
+/* Card images (features/services) */
+.card img {
+  width: 100%;
+  height: auto;
+  margin-bottom: 1rem;
+  border-radius: 0.5rem;
+}
+
+/* About page facility photo */
+.grid.two-col figure img {
+  width: 100%;
+  height: auto;
+  border-radius: 0.75rem;
+}
+
+/* Contact page support illustration */
+#contact-form + img,
+.contact-support img {
+  max-width: 200px;
+  margin: 1rem auto;
+  display: block;
+}

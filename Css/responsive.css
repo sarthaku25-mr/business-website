@@ -1,0 +1,60 @@
+/* Mobile-first toggles & responsive grids */
+@media (max-width: 900px) {
+  .hero-grid { grid-template-columns: 1fr; }
+  .card-grid { grid-template-columns: 1fr 1fr; }
+  .plans-grid { grid-template-columns: 1fr 1fr; }
+  .grid.two-col { grid-template-columns: 1fr; }
+}
+
+@media (max-width: 640px) {
+  .menu-toggle { display: inline-block; }
+  .primary-nav { display: none; }
+  .primary-nav.is-open { display: block; }
+  .primary-nav .nav-list {
+    flex-direction: column; gap: 0.75rem; padding: 1rem; background: #161a22;
+    border-radius: 0.6rem; margin-top: 0.75rem;
+  }
+
+  .card-grid, .plans-grid { grid-template-columns: 1fr; }
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+@media (max-width: 900px) {
+  .hero__image img {
+    border-radius: 0.5rem;
+  }
+  .card img {
+    margin-bottom: 0.75rem;
+  }
+}
+
+@media (max-width: 640px) {
+  header .brand img {
+    max-width: 100px;
+  }
+  .hero__image img {
+    width: 100%;
+    height: auto;
+  }
+}
+
+@media (max-width: 900px) {
+  .hero-grid {
+    grid-template-columns: 1fr;
+    text-align: center;
+  }
+
+  .hero__image {
+    margin-top: 1rem;
+    justify-content: center;
+  }
+
+  .hero__content {
+    text-align: center;
+  }
+}

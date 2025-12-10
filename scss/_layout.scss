@@ -1,0 +1,64 @@
+@use 'variables' as *;
+
+.header-grid {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  align-items: center;
+  gap: $space-4;
+}
+
+.primary-nav .nav-list {
+  display: flex;
+  gap: $space-4;
+  list-style: none;
+  padding: 0; margin: 0;
+}
+
+.menu-toggle {
+  display: none; /* visible on mobile in responsive.css */
+  background: transparent;
+  border: 0;
+  cursor: pointer;
+}
+.menu-toggle__bar {
+  display: block;
+  width: 24px; height: 2px;
+  background: $color-text;
+  margin-block: 4px;
+}
+
+.hero-grid {
+  display: grid;
+  grid-template-columns: 1.2fr 0.8fr;
+  gap: $space-6;
+  align-items: center;
+}
+
+.card-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: $space-6;
+}
+
+.plans-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(240px, 1fr));
+  gap: $space-6;
+}
+
+.footer-grid {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: $space-4;
+  align-items: center;
+}
+.footer-nav {
+  display: flex; gap: $space-4; list-style: none; padding: 0; margin: 0;
+}
+
+/* Utility two-column layout (About page) */
+.grid.two-col {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: $space-6;
+}

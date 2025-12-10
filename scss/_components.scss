@@ -1,0 +1,55 @@
+@use 'variables' as *;
+@use 'mixins' as *;
+
+.site-header {
+  background: $color-surface;
+  padding-block: $space-3;
+}
+
+.brand img { display: block; }
+
+.btn { @include btn($color-surface, $color-text); }
+.btn--primary { @include btn($color-primary, #0b1220); }
+.btn--outline {
+  @include btn(transparent, $color-text);
+  border-color: $color-muted;
+}
+
+.actions { display: flex; gap: $space-4; }
+
+.card {
+  background: $color-surface;
+  border: 1px solid rgba(255,255,255,0.08);
+  border-radius: 0.8rem;
+  padding: $space-6;
+}
+.card__title { color: $color-text; }
+.card__body { color: $color-muted; }
+
+.plan-card { @extend .card; text-align: left; }
+.plan-card__price {
+  font-weight: 700; color: $color-primary; margin-bottom: $space-3;
+}
+.plan-card__list { padding-left: 1.25rem; margin: 0 0 $space-4; }
+
+.site-footer {
+  padding-block: $space-6;
+  border-top: 1px solid rgba(255,255,255,0.08);
+  background: $color-surface;
+}
+
+.form-field {
+  margin-bottom: $space-5;
+  display: grid;
+  gap: $space-2;
+}
+input, textarea {
+  background: #0c0f14;
+  color: $color-text;
+  border: 1px solid rgba(255,255,255,0.12);
+  border-radius: 0.5rem;
+  padding: $space-4;
+}
+input:focus-visible, textarea:focus-visible { outline: none; box-shadow: 0 0 0 2px $color-primary; }
+.error { color: $color-danger; min-height: 1.25rem; }
+.success { color: $color-success; min-height: 1.25rem; }
